@@ -1,4 +1,4 @@
-Welcome to the Qgis Diff Plugin wiki!
+Qgis Diff Plugin wiki!
 
 Here is the documentation of **Qgis Diff Plugin**
 
