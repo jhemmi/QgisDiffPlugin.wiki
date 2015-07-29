@@ -19,5 +19,6 @@ _Notes:
 **Install** the plugin from  
 * Qgis standard repository or 
 * gitHub zip file - just extract Qgis Diff Plugin zip in $HOME/.qgis2/python/plugins
+No specific python library required
 
 **Version** 0.4 of Diff has been tested on Qgis 2.6 & 2.8 (Fedora & Windows 7)
