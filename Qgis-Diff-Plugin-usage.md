@@ -1,4 +1,4 @@
-_**Qgis Diff Plugin Usage**_
+_**Qgis Diff Plugin Usage & installation**_
 
 Here is the documentation of **Qgis Diff Plugin**
 
@@ -13,7 +13,7 @@ To calculate the differences, choose OK and the list of differences will appear 
 To hesitate, choose Cancel.
 
 _Notes:
-1 when the list of vector is empty or not up to date, activate the bouton "Refresh vector"_
+1 - When the list of vectors is empty or not up to date, activate the bouton "Refresh vectors"_
 
 
 **Install** the plugin from  
