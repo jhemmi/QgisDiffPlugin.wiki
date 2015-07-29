@@ -2,7 +2,7 @@ _**Qgis Diff Plugin Usage**_
 
 Here is the documentation of **Qgis Diff Plugin**
 
-Open your Qgis project and active the Diff menu from the extension Menu. In the Diff dialog,
+**USAGE** Open your Qgis project and active the Diff menu from the extension Menu. In the Diff dialog,
 * Choose one vector in the list (*1)
 * Choose the vector's field you want to compare during the diff
 * Choose the TextFile, you can modify your separator
@@ -15,8 +15,9 @@ To hesitate, choose Cancel.
 _Notes:
 1 when the list of vector is empty or not up to date, activate the bouton "Refresh vector"_
 
-Diff version is 0.4 and has been tested on Qgis 2.6 & 2.8 (Fedora and Windows 7)
 
-Install the plugin from  
+**Install** the plugin from  
 * Qgis standard repository or 
 * gitHub zip file - just extract Qgis Diff Plugin zip in $HOME/.qgis2/python/plugins
+
+**Version** 0.4 of Diff has been tested on Qgis 2.6 & 2.8 (Fedora & Windows 7)
