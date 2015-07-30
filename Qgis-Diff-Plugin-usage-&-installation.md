@@ -1,6 +1,8 @@
 _**Qgis Diff Plugin Usage & installation**_
 
 Here is the documentation of **Qgis Diff Plugin**
+Diff Plugin for Qgis helps comparaison of data in a vector versus a text file. You verify which data miss the vector or the text file to be complete.
+Le plugin Diff pour Qgis permet de comparer les informations d'un vecteur à celle d'un fichier texte. Il s'agit de vérifier quels éléments manquent à un vecteur ou à un fichier texte pour être complet.
 
 **USAGE** Open your Qgis project and active the Diff menu from the extension Menu. In the Diff dialog,
 * Choose one vector in the list (*1)
@@ -21,4 +23,4 @@ _Notes:
 * gitHub zip file - just extract Qgis Diff Plugin zip in $HOME/.qgis2/python/plugins
 No specific python library required
 
-**Version** 0.4 of Diff has been tested on Qgis 2.6 & 2.8 (Fedora & Windows 7)
+**Version** 0.4 of Diff has been tested on Qgis 2.6 on Fedora & 2.8 on Windows 7)
