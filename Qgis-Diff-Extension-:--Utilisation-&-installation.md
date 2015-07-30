@@ -1,12 +1,12 @@
 _**Qgis Diff Extension Utilisation & installation**_
 
 Voici la documentation de l'**Extension Diff Pour Qgis**
-qui permet de comparer les informations d'un vecteur à celle d'un fichier texte. Il s'agit de vérifier quels éléments manquent à un vecteur ou à un fichier texte pour être complet.
+qui permet de comparer les informations d'un vecteur à celles d'un fichier texte. Il s'agit de vérifier quels éléments manquent à un vecteur ou à un fichier texte pour être complet.
 
 **Installation** l'extension depuis  
 * le dépôt standard Qgis   
 * gitHub zip file - extraire Qgis Diff Plugin zip dans $HOME/.qgis2/python/plugins. Renommer le nouveau répertoire en Diff.
-Aucun library python n'est requise.
+Aucun librarie python n'est requise.
 
 **Utilisation** Ouvrir votre projet Qgis & activer Diff menu depuis l'extension Menu. Dans le dialogue Diff :
 * Choisir un vecteur dans la liste (*1)
