@@ -21,7 +21,7 @@ Pour hésiter, choisir Cancel.
 
 
 _Notes:
-1 - Si la liste des vecteurs est vide ou non à jour, activer le bouton "Rafraîchir vecteurs"_
+1 - Si la liste des vecteurs est vide ou non à jour, activez le bouton "Rafraîchir les vecteurs"_
 
 
-**Version** 0.4 de Diff a été testé sous Qgis 2.6 & Fedora mais aussi sous 2.8 & Windows 7.
+**La Version** 0.4 de Diff a été testé sous Qgis 2.6 & Fedora mais aussi sous 2.8 & Windows 7.
