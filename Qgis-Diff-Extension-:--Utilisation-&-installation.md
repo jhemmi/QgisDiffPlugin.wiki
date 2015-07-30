@@ -6,7 +6,8 @@ qui permet de comparer les informations d'un vecteur à celles d'un fichier text
 **Installation** de l'extension depuis  
 * le dépôt standard Qgis   
 * gitHub zip file - extraire Qgis Diff Plugin zip dans $HOME/.qgis2/python/plugins. Renommer le nouveau répertoire en Diff.
-Aucun librarie python n'est requise.
+
+Aucune librarie python n'est requise.
 
 **Utilisation** Ouvrir votre projet Qgis & activer Diff menu depuis l'extension Menu. Dans le dialogue Diff :
 * Choisir un vecteur dans la liste (*1)
