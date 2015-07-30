@@ -1,7 +1,7 @@
 _**Qgis Diff Extension Utilisation & installation**_
 
 Voici la documentation de l'**Extension Diff Pour Qgis**
-L'extension Diff pour Qgis permet de comparer les informations d'un vecteur à celle d'un fichier texte. Il s'agit de vérifier quels éléments manquent à un vecteur ou à un fichier texte pour être complet.
+qui permet de comparer les informations d'un vecteur à celle d'un fichier texte. Il s'agit de vérifier quels éléments manquent à un vecteur ou à un fichier texte pour être complet.
 
 **Installation** l'extension depuis  
 * le dépôt standard Qgis   
