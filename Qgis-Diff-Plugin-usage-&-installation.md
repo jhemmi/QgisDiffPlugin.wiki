@@ -18,7 +18,6 @@ No specific python library required
 To calculate the differences, choose OK and the list of differences will appear in the box under the boutons.
 To hesitate, choose Cancel.
 
-_Notes:
-1 - When the list of vectors is empty or not up to date, activate the bouton "Refresh vectors"_
+_Notes: When the list of vectors is empty or not up to date, activate the bouton "Refresh vectors"_
 
-**Version** 0.4 of Diff has been tested on Qgis 2.6 on Fedora & 2.8 on Windows 7)
+**Version** 1.0 of Diff has been tested on Qgis 2.12 on Fedora & 2.8 on Windows 7)
